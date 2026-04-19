@@ -67,6 +67,4 @@ sometimes it works perfectly
 
 either way i keep going
 
-## 📡
-🌐 https://bendus-scripts.hu/
 discord: @_bndz.
