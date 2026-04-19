@@ -66,5 +66,3 @@ sometimes it’s messy
 sometimes it works perfectly
 
 either way i keep going
-
-discord: @_bndz.
