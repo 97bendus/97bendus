@@ -4,7 +4,6 @@ just building stuff and figuring things out
 code, clothes, clean ui
 
 🇭🇺 hungary
-🌐 https://bendus-scripts.hu/
 
 ## 🌀 about
 just learning by doing. breaking things, rebuilding them better
